@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+
+*.mp4
+*.avi
+*.mov
+*.png
+*.pdf
+
+outputs/
+.vscode/
+.env
+.venv/
